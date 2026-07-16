@@ -65,6 +65,7 @@ public final class CardboardFeature extends Feature {
         }
 
         if (mc.player.isPassenger()) return;
+        if (ChainSlideBoostFeature.isPlayerRidingChain()) return;
 
         mc.player.input.shiftKeyDown = false;
         mc.player.connection.send(new ServerboundPlayerCommandPacket(

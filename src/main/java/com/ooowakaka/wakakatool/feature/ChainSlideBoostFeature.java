@@ -72,6 +72,16 @@ public final class ChainSlideBoostFeature extends Feature {
             && INSTANCE.isEmptyHandRideEnabled();
     }
 
+    public static boolean isPlayerRidingChain() {
+        if (INSTANCE == null) return false;
+        if (!INSTANCE.reflectionReady && !INSTANCE.ensureReflection()) return false;
+        try {
+            return INSTANCE.ridingChainConveyorField.get(null) != null;
+        } catch (Exception e) {
+            return false;
+        }
+    }
+
     @Override
     public void onEnable() {
         savedRidingPos = null;
