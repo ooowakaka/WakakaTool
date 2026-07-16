@@ -1,5 +1,4 @@
 # Wakakatool
-jar在右边Releases
 Minecraft 1.21.1 NeoForge 模组。窝要关注😭😭😭😭😭😭😭😭
 https://space.bilibili.com/351674558
 ## 功能
@@ -17,6 +16,7 @@ https://space.bilibili.com/351674558
 - Java 21
 
 ## 安装
+jar在右边Releases
 
 将 `.jar` 放入 `mods` 文件夹。
 
