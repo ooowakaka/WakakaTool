@@ -1,0 +1,27 @@
+{
+  "wakakatool.configuration.section.wakakatool.common.toml": "Wakakatool",
+  "wakakatool.configuration.section.wakakatool.common.toml.title": "Wakakatool Config",
+
+  "wakakatool.configuration.cardboard": "Cardboard",
+
+  "wakakatool.configuration.cardboardEnabled": "Enable Cardboard",
+  "wakakatool.configuration.cardboardEnabled.tooltip": "Keep sneaking (box form), fit in 1.5 block gaps",
+  "wakakatool.configuration.cardboardNormalView": "Normal Player View",
+  "wakakatool.configuration.cardboardNormalView.tooltip": "Camera at normal height, server still sees box form",
+
+  "wakakatool.key.category": "Wakakatool",
+  "wakakatool.key.cardboard": "Cardboard",
+  "wakakatool.key.cancelcardboardvisuals": "Cancel Cardboard Overlay",
+
+  "wakakatool.configuration.cancelcardboardvisuals": "Cancel Cardboard Overlay",
+  "wakakatool.configuration.cancelcardboardvisualsEnabled": "Enable Cancel Cardboard Overlay",
+
+  "wakakatool.configuration.chainslideboost": "Chain Slide Boost",
+
+  "wakakatool.configuration.chainslideboostEnabled": "Enable Chain Slide Boost",
+  "wakakatool.configuration.chainslideboostMultiplier": "Speed Multiplier",
+  "wakakatool.configuration.chainslideboostLockToChain": "Lock to Chain",
+  "wakakatool.configuration.chainslideboostEmptyHandRide": "Empty Hand Ride",
+
+  "wakakatool.key.chainslideboost": "Chain Slide Boost"
+}

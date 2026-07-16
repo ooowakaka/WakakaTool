@@ -1,0 +1,26 @@
+{
+  "wakakatool.configuration.section.wakakatool.common.toml": "Wakakatool 配置",
+  "wakakatool.configuration.section.wakakatool.common.toml.title": "Wakakatool",
+
+  "wakakatool.configuration.cardboard": "常驻纸壳",
+
+  "wakakatool.configuration.cardboardEnabled": "启用常驻纸壳",
+  "wakakatool.configuration.cardboardEnabled.tooltip": "开启后玩家始终保持潜行（盒子形态）怪物无仇恨",
+  "wakakatool.configuration.cardboardNormalView": "正常玩家视角",
+  "wakakatool.configuration.cardboardNormalView.tooltip": "摄像机使用正常高度，服务器端仍为盒子形态",
+  "wakakatool.key.category": "Wakakatool",
+  "wakakatool.key.cardboard": "常驻纸壳",
+  "wakakatool.key.cancelcardboardvisuals": "取消纸壳视角遮挡",
+
+  "wakakatool.configuration.cancelcardboardvisuals": "取消纸壳视角遮挡",
+  "wakakatool.configuration.cancelcardboardvisualsEnabled": "启用取消纸壳视角遮挡",
+
+  "wakakatool.configuration.chainslideboost": "锁链滑行加速",
+
+  "wakakatool.configuration.chainslideboostEnabled": "启用锁链滑行加速",
+  "wakakatool.configuration.chainslideboostMultiplier": "速度倍率",
+  "wakakatool.configuration.chainslideboostLockToChain": "固定到锁链",
+  "wakakatool.configuration.chainslideboostEmptyHandRide": "空手上锁链",
+
+  "wakakatool.key.chainslideboost": "锁链滑行加速"
+}
