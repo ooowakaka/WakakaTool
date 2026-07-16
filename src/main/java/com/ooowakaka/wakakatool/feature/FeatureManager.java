@@ -12,9 +12,6 @@ public final class FeatureManager {
 
     private FeatureManager() {}
 
-    // Feature instances register themselves in their constructor.
-    // WakakatoolConfig.build() must be called after all Feature
-    // constructors to ensure defineConfig() sees every feature.
     static void register(Feature feature) {
         FEATURES.add(feature);
     }
