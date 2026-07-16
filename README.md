@@ -1,7 +1,7 @@
 # Wakakatool
 
-Minecraft 1.21.1 NeoForge 模组。
-
+Minecraft 1.21.1 NeoForge 模组。窝要关注😭😭😭😭😭😭😭😭
+https://space.bilibili.com/351674558
 ## 功能
 
 | 功能 | 说明 |
